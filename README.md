@@ -20,7 +20,6 @@ Building practical software, exploring Artificial Intelligence, and turning idea
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=pushkarnpatil2009&style=flat-square&color=8B0D1A&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
