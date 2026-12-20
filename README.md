@@ -49,7 +49,7 @@ A modular application built to organize study planning, learning tracks, career 
 
 **Focus areas:** AI-assisted workflows · Academic planning · Career intelligence · PWA · Notifications
 
-[![Repository](https://img.shields.io/badge/Source%20Code-MAKE-181717?style=flat&logo=github)](https://github.com/pushkarnpatil2009/MAKE)
+[![Repository](https://img.shields.io/badge/Source%20Code-Pushkar--Portfolio-181717?style=flat&logo=github)](https://github.com/pushkarnpatil2009/Pushkar-Portfolio)
 
 > The workspace contains personal and authenticated workflows. This repository is its source-code reference; it is not presented as an unrestricted public demo.
 
@@ -57,7 +57,7 @@ A modular application built to organize study planning, learning tracks, career 
 A cinematic portfolio showcasing my background, projects, skills, learning journey, and certificates.
 
 [![Visit Portfolio](https://img.shields.io/badge/Visit-Live%20Portfolio-8B0D1A?style=flat&logo=googlechrome&logoColor=white)](https://pushkar-patil.onrender.com/)
-[![Portfolio Source](https://img.shields.io/badge/Source-MAKE-181717?style=flat&logo=github)](https://github.com/pushkarnpatil2009/MAKE)
+[![Portfolio Source](https://img.shields.io/badge/Source-Pushkar--Portfolio-181717?style=flat&logo=github)](https://github.com/pushkarnpatil2009/Pushkar-Portfolio)
 
 ### 🐍 Python Learning
 A repository for Python practice, experiments, and learning progress.
